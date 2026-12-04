@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>බුද්ධි පරික්ෂණ කෙටි ක්‍රම 70+ | PSB Academy සජීවීකරණ අන්තර්ක්‍රියාකාරී පොත</title>
+  <title>බුද්ධි පරීක්ෂණ කෙටි ක්‍රම 70+ | PSB Academy වීඩියෝ පාඩම් අන්තර්ක්‍රියාකාරී පොත</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -102,31 +102,33 @@
 
   <!-- Top Header -->
   <header class="sticky top-0 z-40 bg-brand-teal dark:bg-slate-900 text-white shadow-md border-b border-brand-tealLight/40 dark:border-slate-800">
-    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-10 h-10 rounded-xl bg-brand-gold text-brand-teal flex items-center justify-center font-extrabold text-lg shadow-sm shrink-0">
-          70+
-        </div>
-        <div class="min-w-0">
-          <h1 class="text-base sm:text-lg font-bold leading-tight truncate">බුද්ධි පරික්ෂණ කෙටි ක්‍රම 70+</h1>
-          <p class="text-[11px] sm:text-xs text-brand-gold/95 font-medium truncate">PSB Academy • සජීවීකරණ + හඬ උපදෙස් සහිත SLAS / SLEAS පොත</p>
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex flex-col md:flex-row md:items-center justify-between gap-2.5 md:gap-3">
+      <div class="flex items-center justify-between gap-2.5 min-w-0">
+        <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-gold text-brand-teal flex items-center justify-center font-extrabold text-base sm:text-lg shadow-sm shrink-0">
+            70+
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-lg font-bold leading-snug">බුද්ධි පරීක්ෂණ කෙටි ක්‍රම 70+</h1>
+            <p class="text-[11px] sm:text-xs text-brand-gold/95 font-medium leading-snug">PSB Academy • වීඩියෝ පාඩම් + හඬ උපදෙස් සහිත SLAS / SLEAS පොත</p>
+          </div>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 shrink-0">
+      <div class="flex items-center flex-wrap sm:flex-nowrap gap-1.5 sm:gap-2 shrink-0">
         <button id="btnGlobalVoice" type="button" title="හඬ උපදෙස් සක්‍රීය/නිහඬ කරන්න" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-medium transition">
-          <i id="iconGlobalVoice" data-lucide="volume-2" class="w-4 h-4 text-brand-gold"></i>
+          <i id="iconGlobalVoice" data-lucide="volume-2" class="w-4 h-4 text-brand-gold shrink-0"></i>
           <span id="labelGlobalVoice" class="hidden lg:inline">හඬ: සක්‍රීයයි</span>
         </button>
-        <button id="btnFormulaSheet" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-medium transition">
-          <i data-lucide="scroll-text" class="w-4 h-4 text-brand-gold"></i>
-          <span class="hidden md:inline">සූත්‍ර පත්‍රිකාව</span>
+        <button id="btnFormulaSheet" type="button" class="inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none px-2.5 sm:px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-medium transition whitespace-nowrap">
+          <i data-lucide="scroll-text" class="w-4 h-4 text-brand-gold shrink-0"></i>
+          <span>වැදගත් සූත්‍ර</span>
         </button>
-        <button id="btnMockQuiz" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 rounded-lg bg-brand-gold hover:bg-brand-goldHover text-brand-teal text-xs sm:text-sm font-bold shadow-sm transition">
-          <i data-lucide="trophy" class="w-4 h-4"></i>
-          <span class="hidden sm:inline">SLAS පෙරහුරු</span>
+        <button id="btnMockQuiz" type="button" class="inline-flex items-center justify-center gap-1.5 flex-1 sm:flex-none px-2.5 sm:px-3.5 py-1.5 rounded-lg bg-brand-gold hover:bg-brand-goldHover text-brand-teal text-xs sm:text-sm font-bold shadow-sm transition whitespace-nowrap">
+          <i data-lucide="trophy" class="w-4 h-4 shrink-0"></i>
+          <span>පෙරහුරු ප්‍රශ්න</span>
         </button>
-        <button id="btnThemeToggle" type="button" aria-label="තේමාව මාරු කරන්න" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 transition">
+        <button id="btnThemeToggle" type="button" aria-label="තේමාව මාරු කරන්න" class="p-2 rounded-lg bg-white/10 hover:bg-white/20 transition shrink-0">
           <i id="iconTheme" data-lucide="moon" class="w-4 h-4 text-brand-gold"></i>
         </button>
       </div>
@@ -145,11 +147,11 @@
               <i data-lucide="bar-chart-3" class="w-3.5 h-3.5"></i> ඔබගේ අධ්‍යයන ප්‍රගතිය
             </span>
             <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">
-              <i data-lucide="play-circle" class="w-3 h-3"></i> සජීවී පාඩම් 23 + හඬ උපදෙස්
+              <i data-lucide="play-circle" class="w-3 h-3"></i> වීඩියෝ පාඩම් 71 + හඬ උපදෙස්
             </span>
             <button id="btnResetProgress" type="button" class="text-[11px] text-slate-400 hover:text-rose-500 underline transition">ප්‍රගතිය යළි අරඹන්න</button>
           </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">මාතෘකාවක් තෝරා <strong>🎬 සජීවී පාඩම</strong> බලන්න; හඬ උපදෙස් සමඟ පියවරෙන් පියවර ඉගෙන ගෙන අභ්‍යාස සම්පූර්ණ කරන්න.</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">මාතෘකාවක් තෝරා <strong>🎬 වීඩියෝව</strong> බලන්න; හඬ උපදෙස් සමඟ පියවරෙන් පියවර ඉගෙන ගෙන අභ්‍යාස සම්පූර්ණ කරන්න.</p>
         </div>
 
         <div class="grid grid-cols-3 gap-2.5 sm:gap-3 shrink-0">
@@ -181,7 +183,7 @@
     </section>
 
     <!-- Chapter Tabs -->
-    <nav aria-label="පරිච්ඡේද" class="flex gap-2 overflow-x-auto no-scrollbar pb-1" id="chapterTabsContainer"></nav>
+    <nav aria-label="පරිච්ඡේද" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2" id="chapterTabsContainer"></nav>
 
     <!-- Search & Filter Bar -->
     <section class="flex flex-col sm:flex-row gap-2.5 items-stretch sm:items-center justify-between">
@@ -190,14 +192,14 @@
         <input
           id="searchInput"
           type="text"
-          placeholder="කෙටි ක්‍රමයක් සොයන්න... (උදා: ත්‍රිකෝණ, දාදු කැට, ඔරලෝසු, භ්‍රමණ)"
+          placeholder="කෙටි ක්‍රමයක් සොයන්න... (ත්‍රිකෝණ, දාදු කැට, ඔරලෝසු)"
           class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold/70 focus:border-brand-teal transition"
         />
         <button id="btnClearSearch" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
-      <div class="flex items-center gap-2 shrink-0">
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
         <button id="btnFilterAll" type="button" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-teal text-white transition">
           සියල්ල
         </button>
@@ -8189,13 +8191,14 @@
 
     function renderChapterTabs() {
       const container = document.getElementById('chapterTabsContainer');
-      container.innerHTML = BOOK_DATA.map(ch => {
+      container.innerHTML = BOOK_DATA.map((ch, idx) => {
         const isActive = ch.id === state.activeChapterId;
+        const spanCls = idx === BOOK_DATA.length - 1 && BOOK_DATA.length % 2 === 1 ? 'col-span-2 sm:col-span-1' : '';
         return `
           <button
             type="button"
             data-chapter-id="${ch.id}"
-            class="chapter-tab shrink-0 inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition border ${
+            class="chapter-tab ${spanCls} w-full flex flex-wrap items-center justify-center gap-1.5 px-2.5 py-2.5 rounded-xl text-xs sm:text-[13px] font-bold text-center leading-tight transition border ${
               isActive
                 ? 'bg-brand-teal text-white border-brand-teal shadow-sm'
                 : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-brand-gold'
@@ -8203,8 +8206,8 @@
           >
             <span>${ch.shortTitle}</span>
             ${ch.isAvailable
-              ? `<span class="px-1.5 py-0.5 text-[10px] rounded-md ${isActive ? 'bg-brand-gold text-brand-teal' : 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'}">සම්පූර්ණයි</span>`
-              : `<span class="px-1.5 py-0.5 text-[10px] rounded-md ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-400'}">ළඟදීම</span>`
+              ? `<span class="px-1.5 py-0.5 text-[10px] rounded-md shrink-0 ${isActive ? 'bg-brand-gold text-brand-teal' : 'bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300'}">සම්පූර්ණයි</span>`
+              : `<span class="px-1.5 py-0.5 text-[10px] rounded-md shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-400'}">ළඟදීම</span>`
             }
           </button>
         `;
@@ -8343,11 +8346,11 @@
                         <button
                           type="button"
                           data-lesson-id="${item.id}"
-                          title="සජීවී පාඩම අරඹන්න"
+                          title="වීඩියෝව අරඹන්න"
                           class="btn-open-lesson hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-brand-teal/10 dark:bg-brand-gold/15 text-brand-teal dark:text-brand-gold hover:bg-brand-teal hover:text-white text-xs font-bold transition"
                         >
                           <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i>
-                          <span>සජීවී පාඩම</span>
+                          <span>වීඩියෝව</span>
                         </button>
                         <button
                           type="button"
@@ -8411,7 +8414,7 @@
                             class="btn-open-lesson flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-teal hover:bg-brand-tealLight text-white font-extrabold text-sm shadow-sm transition"
                           >
                             <i data-lucide="play-circle" class="w-4 h-4 text-brand-gold"></i>
-                            <span>🎬 සජීවී පාඩම (හඬ සමඟ)</span>
+                            <span>🎬 වීඩියෝව</span>
                           </button>
                           <button
                             type="button"
@@ -8557,7 +8560,7 @@
         }
         if (stepBadge) stepBadge.textContent = `පියවර ${stepIdx + 1} / ${total} • ${current.title}`;
         if (captionEl) captionEl.textContent = current.narration;
-        if (statusEl) statusEl.textContent = isPlaying ? (audio ? 'සිංහල හඬ සමඟ ධාවනය වේ...' : 'සජීවී පාඩම ධාවනය වේ...') : 'නතර කර ඇත';
+        if (statusEl) statusEl.textContent = isPlaying ? (audio ? 'සිංහල හඬ සමඟ ධාවනය වේ...' : 'වීඩියෝව ධාවනය වේ...') : 'නතර කර ඇත';
         if (waveEl) waveEl.classList.toggle('hidden', !(isPlaying && state.voiceEnabled));
         const isAtEnd = audio ? (stepIdx === total - 1 && audio.ended) : synthEnded;
         if (playBtnText) playBtnText.textContent = isPlaying ? 'නවතන්න' : (isAtEnd ? 'යළි බලන්න' : 'ධාවනය කරන්න');
@@ -8673,7 +8676,7 @@
                   <span class="w-1 h-3 bg-emerald-500 rounded-full voice-bar" style="animation-delay:0.15s"></span>
                   <span class="w-1 h-2 bg-brand-gold rounded-full voice-bar" style="animation-delay:0.3s"></span>
                 </span>
-                <span id="lessonStatusText">${audio ? 'සිංහල හඬ සමඟ ධාවනය වේ...' : 'සජීවී පාඩම ධාවනය වේ...'}</span>
+                <span id="lessonStatusText">${audio ? 'සිංහල හඬ සමඟ ධාවනය වේ...' : 'වීඩියෝව ධාවනය වේ...'}</span>
               </span>
             </div>
 
@@ -8706,7 +8709,7 @@
           <div class="p-4 rounded-xl bg-brand-teal text-white shadow-sm space-y-1.5">
             <div class="flex items-center justify-between gap-2">
               <span class="text-[11px] font-bold text-brand-gold uppercase tracking-wider flex items-center gap-1.5">
-                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i> සිංහල ගුරු හඬ උපදෙස් (සජීවී පාඩම)
+                <i data-lucide="volume-2" class="w-3.5 h-3.5"></i> සිංහල ගුරු හඬ උපදෙස් (වීඩියෝව)
               </span>
               <button id="btnLessonVoiceToggle" type="button" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-white/15 hover:bg-white/25 text-[11px] font-bold transition">
                 <i id="lessonVoiceIcon" data-lucide="${state.voiceEnabled ? 'volume-2' : 'volume-x'}" class="w-3.5 h-3.5 text-brand-gold"></i>
@@ -8743,7 +8746,7 @@
         </div>
       `;
 
-      openModal('🎬 සජීවීකරණ වීඩියෝ පාඩම (සිංහල හඬ සමඟ)', item.title, html);
+      openModal('🎬 වීඩියෝව (සිංහල හඬ සමඟ)', item.title, html);
 
       if (audio) {
         audio.addEventListener('loadedmetadata', updateTimelineDOM);
@@ -9008,7 +9011,7 @@
                   <span>${hintOpen ? 'ඉඟිය සඟවන්න' : '💡 පිළිතුරට පෙර ඉඟියක් බලන්න'}</span>
                 </button>
                 <button id="btnWatchLessonFromEx" type="button" class="inline-flex items-center gap-1 text-xs font-bold text-brand-teal dark:text-brand-gold hover:underline">
-                  <i data-lucide="play-circle" class="w-3.5 h-3.5"></i> සජීවී පාඩම නැවත බලන්න
+                  <i data-lucide="play-circle" class="w-3.5 h-3.5"></i> වීඩියෝව නැවත බලන්න
                 </button>
               </div>
               ${hintOpen ? `
@@ -9195,7 +9198,7 @@
           `).join('')}
         </div>
       `;
-      openModal('විභාග ක්ෂණික පුනරීක්ෂණය', '📜 පරිච්ඡේද 1–5 — සියලුම සූත්‍ර පත්‍රිකාව (71)', html);
+      openModal('විභාග ක්ෂණික පුනරීක්ෂණය', '📜 පරිච්ඡේද 1–5 — වැදගත් සූත්‍ර (71)', html);
     }
 
     // =========================================================================
@@ -9282,7 +9285,7 @@
           </div>
         `;
 
-        openModal('🏆 SLAS අහඹු පෙරහුරු ප්‍රශ්න පත්‍රය', 'කාල සීමිත මිශ්‍ර පරීක්ෂණය (ප්‍රශ්න 10)', html);
+        openModal('🏆 පෙරහුරු ප්‍රශ්න පත්‍රය', 'කාල සීමිත මිශ්‍ර පරීක්ෂණය (ප්‍රශ්න 10)', html);
 
         document.querySelectorAll('.mock-opt').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -9322,7 +9325,7 @@
               <i data-lucide="trophy" class="w-9 h-9"></i>
             </div>
             <div>
-              <h3 class="text-xl font-extrabold">${expired ? 'කාලය අවසන්!' : 'SLAS පෙරහුරු පරීක්ෂණය අවසන්!'}</h3>
+              <h3 class="text-xl font-extrabold">${expired ? 'කාලය අවසන්!' : 'පෙරහුරු ප්‍රශ්න පරීක්ෂණය අවසන්!'}</h3>
               <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
                 ඔබ ලබාගත් ලකුණු: <span class="text-lg font-extrabold text-brand-teal dark:text-brand-gold">${score} / 10 (${pct}%)</span>
               </p>
@@ -9333,7 +9336,7 @@
             </div>
           </div>
         `;
-        openModal('🏆 SLAS පෙරහුරු ප්‍රතිඵලය', 'මිශ්‍ර පරීක්ෂණ වාර්තාව', html);
+        openModal('🏆 පෙරහුරු ප්‍රශ්න ප්‍රතිඵලය', 'මිශ්‍ර පරීක්ෂණ වාර්තාව', html);
         document.getElementById('btnMockAgain').addEventListener('click', openSlasMockQuiz);
         document.getElementById('btnMockClose').addEventListener('click', closeModal);
       }
